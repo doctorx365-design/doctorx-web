@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  /* Heritage Tech Palette - Light Mode */
+  --background: #F9F8F4;
+  /* Off-White / Cream */
+  --foreground: #0F172A;
+  /* Medical Navy / Slate 900 */
+
+  --primary: #4338ca;
+  /* Deep Indigo / Indigo 700 */
+  --primary-foreground: #ffffff;
+
+  --secondary: #0F172A;
+  /* Medical Navy */
+  --secondary-foreground: #ffffff;
+
+  --accent: #0F172A;
+  /* Medical Navy */
+  --accent-foreground: #ffffff;
+
+  --muted: #f1f5f9;
+  /* Slate 100 */
+  --muted-foreground: #475569;
+  /* Slate 600 */
+
+  --border: #e2e8f0;
+  /* Slate 200 */
+  --input: #e2e8f0;
+  --ring: #4338ca;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  --font-body: var(--font-lora), ui-serif, Georgia, serif;
+  --font-script: var(--font-script), cursive;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
